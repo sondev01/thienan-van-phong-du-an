@@ -16,10 +16,12 @@ Chi phí thuộc pháp nhân nào, dự án nào. Hóa đơn sai tên công ty t
 ## Thanh toán nhà thầu
 
 Khối lượng được xác nhận, đơn giá hợp đồng, trừ tạm ứng, giữ lại, phạt có biên bản. Lũy kế không vượt giá hợp đồng cộng phụ lục đã ký.
+Đổi số đã gồm VAT về cùng cơ sở với giá hợp đồng trước khi nhập; phát sinh chưa có phụ lục để dòng riêng. Bù trừ công nợ chỉ khi hợp đồng cho phép và có biên bản hai bên ký; hóa đơn mỗi bên vẫn lập đủ.
 
 ## Phân bổ
 
 Chi phí chung theo tiêu thức đã duyệt (thời gian, giá trị), giữ nhất quán giữa các kỳ.
+Chưa có tiêu thức được duyệt thì hỏi cách chia kỳ trước, số liệu từng dự án và pháp nhân đứng tên hóa đơn; chỉ đưa công thức hoặc ví dụ minh họa, không tự chia đều ra số để ghi sổ.
 
 ## Đổi tài khoản nhận tiền
 
@@ -50,7 +52,7 @@ Trừ theo tỷ lệ mỗi đợt: --thu-hoi-pct 40 --thu-hoi-tu-dot 2. Cách kh
 
 ```text
 python scripts/tuoi_no.py phai_thu.csv --ngay 2027-01-04 -o tuoi_no.xlsx
-Cột: khach, chung_tu, han, so_tien
+Cột: khach, chung_tu, han, so_tien   (tùy chọn: da_tra, được trừ vào so_tien). Tiền khách ứng trước không tự bù trừ.
 ```
 
 ## Bàn giao

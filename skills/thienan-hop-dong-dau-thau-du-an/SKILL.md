@@ -16,6 +16,7 @@ Hỏi nguồn vốn: vốn nhà nước theo Luật Đấu thầu, vốn tư nh�
 ## Hồ sơ mời thầu
 
 Phạm vi, ranh giới gói, bản vẽ đúng phiên bản, khối lượng, tiêu chí công bố trước, dự thảo hợp đồng. Trả lời làm rõ gửi **mọi** nhà thầu.
+Khung gói vốn tư nhân: thư mời, phạm vi và ranh giới, yêu cầu năng lực, mẫu bảng giá, cách đánh giá, dự thảo hợp đồng, phụ lục bản vẽ đúng phiên bản.
 
 ## Đánh giá
 
@@ -53,7 +54,13 @@ dieu_kien.csv: ncc, chi_phi_khac, cong_no, ky_thuat (dat/khong/chua_ro), ngay_gi
 
 ```text
 python scripts/theo_doi_han.py ho_so.csv --ngay 2027-01-11 --truoc 15 -o theo_doi_han.xlsx
-Cột: ma, noi_dung, nguoi, han, trang_thai (chua/dang/cho_ben_ngoai/xong)   (tùy chọn: nhom, vuong_mac, buoc_tiep)
+Cột: ma, noi_dung, nguoi, han, trang_thai (chua/dang/cho_ben_ngoai/xong/con_han)
+Tùy chọn: nhom, vuong_mac, buoc_tiep
+          muc_do     nguy_hiem (nguy hiểm tính mạng: luôn xếp đầu), cao (hạn tòa, thuế, bảo lãnh...), thuong
+          bao_truoc  số ngày phải làm trước hạn (nộp gia hạn, báo chấm dứt): công cụ xếp theo hạn trừ số ngày này
+          can_truoc  ngày công việc cần kết quả; hạn muộn hơn ngày này thì báo và xếp theo ngày sớm hơn
+          phu_thuoc  mã việc phải xong trước; hạn sớm hơn việc đó thì báo sai trình tự
+con_han = giấy tờ còn hiệu lực, chỉ theo dõi. Ngày làm việc phải đổi ra ngày cụ thể trước khi nhập.
 han để trống: đưa vào danh sách chưa có hạn, không tự đặt hạn.
 ```
 

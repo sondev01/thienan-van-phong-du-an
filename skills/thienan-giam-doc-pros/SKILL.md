@@ -21,10 +21,15 @@ Mỗi hợp đồng: giá trị, đã làm, đã thu, chi phí còn lại, ngư�
 
 Văn bản hóa phạm vi: ai làm, ai duyệt, ai trả tiền. Việc nhận miệng phải xác nhận trong ngày.
 
+## Báo cáo tuần
+
+Một trang: kết luận, tiền, bảng hợp đồng, hợp đồng đỏ, nhân sự, việc cần công ty mẹ quyết.
+
 ## Căn cứ pháp lý
 
 - `references/phap-ly-quan-tri.md`: doanh nghiệp, lao động, quản trị
 - `references/phap-ly-xay-dung.md`: xây dựng, hợp đồng, chất lượng, an toàn
+- `references/phap-ly-nghiep-vu.md`: lương, thuế, kế toán, đất đai, đầu tư, PCCC, môi trường
 
 Chỉ dẫn điều có trong tệp hoặc vừa tra được; ghi rõ khi chưa đối chiếu bản gốc.
 

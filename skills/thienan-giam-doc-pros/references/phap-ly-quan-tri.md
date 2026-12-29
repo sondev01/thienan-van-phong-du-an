@@ -2,6 +2,8 @@
 
 Rà soát: 29/12/2026, qua các trang tra cứu và tóm tắt, **chưa đối chiếu bản ký số**. Kiểm tra bản gốc trước khi đưa số điều, con số vào quy chế, nghị quyết, quyết định. Cách ngày rà soát trên 3 tháng thì tra lại hiệu lực.
 
+**Dấu (*)**: ghi theo hiểu biết chung, chưa tra lại trong kỳ rà soát này; phải tra trước khi dùng trong văn bản.
+
 Điều lệ công ty thường quy định chặt hơn luật. **Đọc Điều lệ, quy chế và nghị quyết còn hiệu lực trước**, rồi mới đến bảng này.
 
 | Lĩnh vực | Văn bản | Điểm cần nhớ |
@@ -16,8 +18,15 @@ Rà soát: 29/12/2026, qua các trang tra cứu và tóm tắt, **chưa đối c
 | Tạm đình chỉ công việc | Điều 128 Bộ luật Lao động | Chỉ khi vụ việc phức tạp và để người đó làm việc sẽ gây khó cho xác minh; tham khảo tổ chức đại diện người lao động; tối đa 15 ngày, đặc biệt 90 ngày; tạm ứng 50% lương. Không vi phạm thì trả đủ lương |
 | Quy chế thưởng | Điều 104 Bộ luật Lao động | Công ty quyết định và công bố công khai sau khi tham khảo tổ chức đại diện người lao động nếu có |
 | Thư tín, tin nhắn cá nhân | Hiến pháp, Bộ luật Dân sự, Bộ luật Hình sự | Bí mật thư tín, điện thoại được bảo vệ. Chỉ xem dữ liệu công việc trên tài khoản, thiết bị của công ty theo quy chế đã thông báo |
+| Kỷ luật: trình tự (*) | Điều 123 Bộ luật Lao động; Điều 70 Nghị định 145/2020/NĐ-CP | Báo trước cuộc họp ít nhất 5 ngày làm việc. Thời hiệu 6 tháng; 12 tháng với vi phạm về tài chính, tài sản, bí mật |
+| Tuyển dụng (*) | Điều 17 Bộ luật Lao động | Không giữ bản chính giấy tờ, bằng cấp; không yêu cầu bảo đảm bằng tiền hoặc tài sản |
+| Thử việc (*) | Điều 24-27 Bộ luật Lao động | Tối đa 180 ngày với người quản lý doanh nghiệp, 60 ngày việc cần trình độ cao đẳng trở lên, 30 ngày trung cấp, công nhân kỹ thuật, 6 ngày làm việc với việc khác. Lương ít nhất 85%. Hai bên được hủy, không cần báo trước |
+| Kiêm nhiệm kế toán (*) | Điều 52 Luật Kế toán | Thủ kho, thủ quỹ, người mua bán tài sản không được làm kế toán trong cùng đơn vị; có ngoại lệ cho một số loại hình như doanh nghiệp siêu nhỏ |
+| Công cụ hỗ trợ (*) | Luật 42/2024/QH15 | Roi điện, hơi cay, dùi cui: chỉ đối tượng được trang bị, có giấy phép và đã tập huấn |
+| Giờ lái xe | Luật 118/2025/QH15, từ 01/7/2026 | Lái liên tục không quá 4 giờ. Bỏ mức 10 giờ/ngày, 48 giờ/tuần lái xe; thời giờ làm việc theo Bộ luật Lao động |
+| Tai nạn trên đường đi làm (*) | Điều 39, 45 Luật 84/2015/QH13 | Trên tuyến đường và thời gian hợp lý: vẫn lập hồ sơ; hưởng chế độ còn tùy mức suy giảm khả năng lao động được giám định và lỗi của nạn nhân |
 | Tai nạn lao động | Luật 84/2015/QH13, Nghị định 39/2016/NĐ-CP | Chết người hoặc từ 2 người bị thương nặng: khai báo ngay. Công ty điều tra không quá 7 ngày khi một người bị thương nặng, 4 ngày khi thương nhẹ, tính từ lúc nhận tin báo; vụ phức tạp được xin gia hạn. "Thương nặng" tra Phụ lục II Nghị định 39/2016 cùng giấy chứng thương. Đã quá hạn thì lập đoàn điều tra ngay và ghi đúng ngày thật |
-| Ngày nghỉ | Điều 112 Bộ luật Lao động; Nghị quyết 28/2026/QH16 | Từ 2026 thêm ngày nghỉ hưởng lương 24/11 |
+| Ngày nghỉ | Điều 112 Bộ luật Lao động; Nghị quyết 28/2026/QH16 | Từ 2026 thêm ngày nghỉ hưởng lương 24/11. Ngày nghỉ tuần trùng lễ, Tết thì nghỉ bù ngày làm việc kế tiếp (*) |
 | Dữ liệu cá nhân | Luật 91/2025/QH15 và Nghị định 356/2025/NĐ-CP, hiệu lực 01/01/2026 | Điều 25: hồ sơ ứng viên không trúng tuyển và dữ liệu người đã nghỉ phải xóa, trừ khi có thỏa thuận hoặc luật khác quy định |
 | Hợp đồng, chất lượng, chi phí xây dựng | Luật Xây dựng 135/2025/QH15, Nghị định 206, 207, 210/2026/NĐ-CP | Chi tiết ở gói skill xay-dung |
 

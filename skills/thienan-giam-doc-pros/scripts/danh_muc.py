@@ -36,6 +36,10 @@ def danh_gia(gia_hd, bac, pkh, ptt, ac, con_lai=None, do=(0.90, 0.85), vang=0.95
         ly_do.append(f"CPI {cpi:.2f}")
     if xet_spi and spi is not None and spi < do[1]:
         ly_do.append(f"SPI {spi:.2f}")
+    lai_cpi = gia_hd - (ac if ptt >= 100 else bac / cpi) if cpi and xet_cpi else lai
+    lac_quan = con_lai is not None and xet_cpi and ptt < 100 and lai_cpi < lai - 0.1 * abs(lai)
+    if lac_quan and lai_cpi < 0 <= lai:
+        ly_do.append("theo CPI hiện tại thì lỗ")
     if ly_do:
         den = "ĐỎ"
     else:
@@ -46,9 +50,10 @@ def danh_gia(gia_hd, bac, pkh, ptt, ac, con_lai=None, do=(0.90, 0.85), vang=0.95
         den = "XANH" if xet_cpi else "CHƯA XÉT"
     if lai >= 0 and lai_kh > 0 and lai < 0.8 * lai_kh:
         ly_do.append(f"lãi dự báo giảm {(1 - lai / lai_kh) * 100:.0f}%")
+    if lac_quan:
+        ly_do.append(f"ước còn lại thấp, theo CPI chỉ lãi {lai_cpi:,.0f}")
     if ly_do and den != "ĐỎ":
         den = "VÀNG"
-    lai_cpi = gia_hd - (ac if ptt >= 100 else bac / cpi) if cpi and xet_cpi else lai
     return {"lai_cpi": lai_cpi, "lai_nay": gia_hd * ptt / 100 - ac, "ev": ev, "cpi": cpi, "spi": spi, "eac": eac, "lai": lai, "lai_kh": lai_kh, "den": den, "ly_do": ly_do}
 
 
@@ -91,6 +96,9 @@ def main():
             cb.append(f"{ten}: đã thu nhiều hơn nghiệm thu {-k['chua_thu']:,.0f}, thường là tạm ứng; không tính là lãi và không trừ vào phải thu của công trình khác")
             k["chua_thu"] = 0.0
         ds.append(k)
+    gia = sorted(k["hd"] for k in ds)
+    if len(gia) > 1 and gia[-1] >= 1000 * gia[0]:
+        cb.append(f"Giá hợp đồng lớn nhất gấp {gia[-1] / gia[0]:,.0f} lần nhỏ nhất: kiểm có dòng nhập lệch đơn vị (đồng, triệu, tỷ) không")
     ds.sort(key=lambda k: (list(MAU).index(k["den"]), k["lai"]))
 
     wb = Workbook()

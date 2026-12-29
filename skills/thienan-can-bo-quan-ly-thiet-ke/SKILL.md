@@ -16,10 +16,15 @@ Số, tên, phiên bản, ngày, tình trạng (tham khảo, để thi công, th
 ## RFI
 
 Câu hỏi rõ vị trí, hai cách hiểu, đề xuất của người hỏi, hạn cần trả lời theo tiến độ. Trả lời làm tăng chi phí thì chuyển thành yêu cầu thay đổi.
+So hạn trả lời với ngày thi công (cột can_truoc); hạn muộn hơn thì kéo lên trước.
 
 ## Trình duyệt bản vẽ thi công, mẫu
 
 Kiểm độ đầy đủ, khớp thiết kế, bộ môn khác, rồi chuyển người có thẩm quyền. Kết quả: duyệt, duyệt có ghi chú, sửa và trình lại.
+
+## Thay đổi thiết kế
+
+Tin nhắn, lời nói không thay được bản vẽ sửa đổi có phiên bản, chữ ký chủ trì và chấp thuận của người có thẩm quyền. Chưa có thì giữ bản hiện hành hoặc dừng.
 
 ## Căn cứ pháp lý
 
@@ -35,7 +40,13 @@ Khi người dùng có số liệu, lập tệp CSV đúng cột rồi chạy c�
 
 ```text
 python scripts/theo_doi_han.py ho_so.csv --ngay 2027-01-11 --truoc 15 -o theo_doi_han.xlsx
-Cột: ma, noi_dung, nguoi, han, trang_thai (chua/dang/cho_ben_ngoai/xong)   (tùy chọn: nhom, vuong_mac, buoc_tiep)
+Cột: ma, noi_dung, nguoi, han, trang_thai (chua/dang/cho_ben_ngoai/xong/con_han)
+Tùy chọn: nhom, vuong_mac, buoc_tiep
+          muc_do     nguy_hiem (nguy hiểm tính mạng: luôn xếp đầu), cao (hạn tòa, thuế, bảo lãnh...), thuong
+          bao_truoc  số ngày phải làm trước hạn (nộp gia hạn, báo chấm dứt): công cụ xếp theo hạn trừ số ngày này
+          can_truoc  ngày công việc cần kết quả; hạn muộn hơn ngày này thì báo và xếp theo ngày sớm hơn
+          phu_thuoc  mã việc phải xong trước; hạn sớm hơn việc đó thì báo sai trình tự
+con_han = giấy tờ còn hiệu lực, chỉ theo dõi. Ngày làm việc phải đổi ra ngày cụ thể trước khi nhập.
 han để trống: đưa vào danh sách chưa có hạn, không tự đặt hạn.
 ```
 
