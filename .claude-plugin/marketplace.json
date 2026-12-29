@@ -1,0 +1,16 @@
+{
+  "name": "thienan-van-phong-du-an",
+  "owner": {
+    "name": "Bộ phận Văn phòng dự án"
+  },
+  "metadata": {
+    "description": "Skill theo vị trí của Bộ phận Văn phòng dự án: 4 skill nghiệp vụ và 1 skill ghi góp ý."
+  },
+  "plugins": [
+    {
+      "name": "thienan-van-phong-du-an",
+      "source": "./",
+      "description": "Skill theo vị trí của Bộ phận Văn phòng dự án: 4 skill nghiệp vụ và 1 skill ghi góp ý."
+    }
+  ]
+}

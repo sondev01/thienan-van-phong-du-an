@@ -1,0 +1,13 @@
+ngay,loai,nhom,noi_dung,so_tien,chac_chan,tre,quy_rieng
+2027-01-06,thu,Thanh toán,Công trình B đợt 5 (minh họa),3000000000,co,,
+2027-01-20,thu,Thanh toán,Công trình A đợt 3 (minh họa),4000000000,khong,6,
+2027-01-10,chi,Lương,Lương tháng 12,1500000000,,,
+2027-01-15,chi,Vật tư,Thép đợt 1,2500000000,,,
+2027-01-29,chi,Lương,Lương tháng 1 và thưởng Tết,3500000000,,,
+2027-02-25,chi,Ngân hàng,Trả gốc lãi vay,1000000000,,,
+2027-03-10,thu,Thanh toán,Công trình C đợt 2 (minh họa),2500000000,khong,,
+2027-03-10,chi,Lương,Lương tháng 2,1500000000,,,
+2027-01-12,thu,Tạm ứng,Tạm ứng Công trình D (minh họa),2000000000,co,,Công trình D
+2027-01-22,chi,Vật tư,Thép Công trình D,1200000000,,,Công trình D
+2027-01-29,chi,Thuế,Thuế GTGT quý 4,400000000,,,
+2027-01-29,chi,Bảo hiểm,Bảo hiểm xã hội tháng 1,250000000,,,
